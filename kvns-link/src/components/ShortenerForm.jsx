@@ -29,7 +29,10 @@ const DOMAIN = "kvns.web.id";
    SHORTENER FORM
 ======================================== */
 
-export default function ShortenerForm({ onCreated }) {
+/**
+ * @param {{ onCreated?: () => void }} [props]
+ */
+export default function ShortenerForm({ onCreated } = {}) {
   const captcha = useCaptcha();
   const [url, setUrl] = useState("");
   const [alias, setAlias] = useState("");
